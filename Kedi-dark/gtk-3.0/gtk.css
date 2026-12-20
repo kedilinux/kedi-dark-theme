@@ -5141,3 +5141,9 @@ UnityPanelWidget,
 @define-color wm_border black;
 @define-color content_view_bg #2c2c2c;
 @define-color less_dark_color #204080;
+
+/* pcmanfm --desktop draws the label of a selected desktop icon with these */
+window:selected {
+  background-color: @theme_selected_bg_color;
+  color: @theme_selected_fg_color;
+}
